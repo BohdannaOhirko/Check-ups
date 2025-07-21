@@ -2,6 +2,7 @@
 *::before,
 *::after {
   box-sizing: border-box;
+  font-family: Montserrat, sans-serif;
 }
 html,
 body {
@@ -16,7 +17,7 @@ ul {
   list-style: none;
 }
 body {
-  font-family: "Roboto", Tahoma, Geneva, Verdana, sans-serif;
+  /* font-family: "Roboto", Tahoma, Geneva, Verdana, sans-serif; */
   margin: 0;
   padding: 0;
   background-color: var(--white);
@@ -30,21 +31,31 @@ body {
   margin: 0 auto;
   padding: 0 20px;
 }
+
+.banner {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  position: relative;
+  z-index: 1;
+}
+
 .banner-container {
   background: linear-gradient(
       rgba(240, 248, 255, 0.3),
       rgba(240, 248, 255, 0.3)
     ),
     url("/assets/images/банер.jpg");
-  background-position: top center;
+  background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
-  border-radius: 10px;
   width: 100%;
-  max-width: 1200px;
-  height: 45.67vh;
-  display: block;
-  padding: 20px;
+  height: 60vh;
+  padding: 60px 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  border-radius: 0;
 }
 .top-bar {
   height: 40px;
@@ -124,10 +135,6 @@ nav ul li a .plus {
   color: var(--main-blue);
   transition: color 0.3s ease;
 }
-
-/* nav ul li a:hover .plus {
-  color: var(--white);
-} */
 
 .search__form {
   position: relative;
@@ -258,8 +265,8 @@ nav ul li a .plus {
   z-index: 1;
 }
 
-.banner h1 {
-  font-family: "Roboto";
+.banner-header {
+  /* font-family: "Roboto"; */
   font-size: 54px;
   font-weight: bold;
   color: var(--dark-text);
@@ -282,7 +289,7 @@ nav ul li a .plus {
 
 .checkup-benefits h2,
 .checkup-section h2 {
-  font-family: "Roboto";
+  /* font-family: "Roboto"; */
   font-size: 36px;
   padding-top: 20px;
   text-align: center;
@@ -302,7 +309,6 @@ nav ul li a .plus {
   margin-bottom: 20px;
   padding: 20px;
   border-radius: 10px;
-  /* background-color: var(--light-blue); */
   min-height: 300px;
 }
 
@@ -327,6 +333,38 @@ nav ul li a .plus {
   text-align: center;
   line-height: 2;
 }
+
+.checkup-benefits .benefit-item.fancy {
+  background-color: #f9f9f9;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.checkup-benefits .benefit-item.fancy:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+.checkup-benefits .benefit-item.fancy p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #333;
+}
+.checkup-benefits .icon-benefits.pulse {
+  animation: pulse 2s infinite;
+  border-color: #25aae1;
+  background-color: #eaf7ff;
+}
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 170, 225, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(37, 170, 225, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 170, 225, 0);
+  }
+}
+
 .checkup-section {
   padding: 40px 20px;
 }
@@ -378,4 +416,27 @@ nav ul li a .plus {
   gap: 10px;
   justify-content: center;
   flex-wrap: wrap;
+}
+.body-no-scroll {
+  overflow: hidden;
+  height: 100vh;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(240, 240, 240, 0.3);
+  backdrop-filter: blur(2px);
+  z-index: 9998;
+  pointer-events: none;
+  opacity: 1;
+  transition: background-color 0.3s ease;
+}
+.overlay.show {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
 }

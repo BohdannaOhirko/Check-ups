@@ -7,6 +7,7 @@ import {
 } from "./price-calculator.js";
 import { initFormValidation } from "./form-validation.js";
 import "./dropdown-checkup.js";
+
 document.addEventListener("DOMContentLoaded", () => {
   fetch("/data/data.json")
     .then((res) => res.json())

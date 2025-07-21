@@ -202,32 +202,34 @@
       </header>
     </div>
     <section class="banner" id="initialBanner">
-      <div class="container banner-container">
-        <h1>Check-up</h1>
-        <p>
-          Комплексне обстеження для раннього виявлення захворювань і контролю
-          здоров'я.
-        </p>
-        <button class="button-link openFormBtn">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="20"
-            height="20"
-            fill="white"
-            viewBox="0 0 24 24"
-            class="calendar-icon"
-          >
-            <path
-              d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM5 20V8h14v12H5zm14-14H5V5h14v1z"
-            />
-            <rect x="7" y="10" width="2" height="2" />
-            <rect x="11" y="10" width="2" height="2" />
-            <rect x="15" y="10" width="2" height="2" />
-            <rect x="7" y="14" width="2" height="2" />
-            <rect x="11" y="14" width="2" height="2" />
-            <rect x="15" y="14" width="2" height="2" /></svg
-          >Записатися на чекап
-        </button>
+      <div class="banner-container">
+        <div class="container">
+          <h1 class="banner-header">Check-up</h1>
+          <p>
+            Комплексне обстеження для раннього виявлення захворювань і контролю
+            здоров'я.
+          </p>
+          <button class="button-link openFormBtn">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="white"
+              viewBox="0 0 24 24"
+              class="calendar-icon"
+            >
+              <path
+                d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM5 20V8h14v12H5zm14-14H5V5h14v1z"
+              />
+              <rect x="7" y="10" width="2" height="2" />
+              <rect x="11" y="10" width="2" height="2" />
+              <rect x="15" y="10" width="2" height="2" />
+              <rect x="7" y="14" width="2" height="2" />
+              <rect x="11" y="14" width="2" height="2" />
+              <rect x="15" y="14" width="2" height="2" /></svg
+            >Записатися на чекап
+          </button>
+        </div>
       </div>
     </section>
     <section
@@ -239,8 +241,8 @@
       <div class="container">
         <h2>Переваги чекапу</h2>
         <div class="benefits-list">
-          <div class="benefit-item">
-            <div class="icon-benefits">
+          <div class="benefit-item fancy">
+            <div class="icon-benefits pulse">
               <img
                 src="/assets/images/icon-benefits.png"
                 alt="Регулярне обстеження"
@@ -251,8 +253,8 @@
               здоров'я на належному рівні.
             </p>
           </div>
-          <div class="benefit-item">
-            <div class="icon-benefits">
+          <div class="benefit-item fancy">
+            <div class="icon-benefits pulse">
               <img
                 src="/assets/images/icon-benefits.png"
                 alt="Виявлення захворювань"
@@ -263,8 +265,8 @@
               лікування без затримок і з мінімальним стресом.
             </p>
           </div>
-          <div class="benefit-item center">
-            <div class="icon-benefits">
+          <div class="benefit-item fancy center">
+            <div class="icon-benefits pulse">
               <img
                 src="/assets/images/icon-benefits.png"
                 alt="Індивідуальні рекомендації"
@@ -356,7 +358,7 @@
         </div>
       </div>
     </section>
-
+    <div id="overlay" class="overlay hidden"></div>
     <div id="formModal" class="modal-overlay">
       <div id="modal"></div>
     </div>

@@ -1,5 +1,9 @@
+* {
+  font-family: "Montserrat", sans-serif;
+}
 .checkup-details h2 {
   text-align: center;
+  font-family: "Montserrat", sans-serif;
   font-weight: 600;
   color: var(--gray-text);
   padding-top: 30px;
@@ -38,6 +42,7 @@
   border-radius: 10px;
 }
 .checkup h3 {
+  font-family: "Montserrat", sans-serif;
   margin-bottom: 0.5rem;
   color: var(--text-menu);
   font-size: 1.4rem;
@@ -92,6 +97,7 @@ nav[aria-label="Перемикач пакета"] li button:focus {
 }
 
 .package-details {
+  font-family: "Montserrat", sans-serif;
   background-color: var(--white);
   padding: 1.5rem;
   border-radius: 6px;
@@ -100,6 +106,7 @@ nav[aria-label="Перемикач пакета"] li button:focus {
 }
 
 .package-details h4 {
+  font-family: "Montserrat", sans-serif;
   margin-top: 0;
   color: var(--green-bar);
   font-size: 1.2rem;
@@ -107,6 +114,7 @@ nav[aria-label="Перемикач пакета"] li button:focus {
 }
 
 .package-details ul {
+  font-family: "Montserrat", sans-serif;
   padding-left: 50px;
   margin: 0.5rem 0;
   text-align: left;
@@ -121,6 +129,7 @@ nav[aria-label="Перемикач пакета"] li button:focus {
 }
 
 .package-details p {
+  font-family: "Montserrat", sans-serif;
   font-weight: 500;
   color: var(--dark-text);
   margin-top: 1rem;

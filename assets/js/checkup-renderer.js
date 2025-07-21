@@ -5,7 +5,7 @@ import {
   formatPrice,
   updatePriceDisplay,
 } from "./price-calculator.js";
-
+import { createSignupButton } from "./search-utils.js";
 export async function renderCheckup(checkupId) {
   try {
     const response = await fetch("../data/data.json");
@@ -45,6 +45,7 @@ export function renderCheckupDetails(
     checkup.name
   }" class="checkup-img" />
       </div>
+      
       <div class="checkup-info-column">
         <h3>${checkup.name} чекап</h3>
         <p>${checkup.description}</p>
@@ -80,7 +81,7 @@ export function renderCheckupDetails(
     </ul>
     <div class="checkup-price-box">
   <p class="price-color">Загальна вартість: від <span data-price="total"></span></p>
-</div>
+</div>  
   `;
 
     updatePriceDisplay(detailsDiv, selectedPrices);
@@ -117,6 +118,11 @@ export function renderCheckupDetails(
     });
   } else {
     renderPackage("basic");
+  }
+  const infoColumn = container.querySelector(".checkup-info-column");
+  if (infoColumn) {
+    const signupBtn = createSignupButton(checkup.id);
+    infoColumn.appendChild(signupBtn);
   }
 }
 

@@ -17,7 +17,12 @@ export function loadForm(modal, modalContent) {
     })
     .then((html) => {
       modalContent.innerHTML = html;
-
+      document.body.classList.add("body-no-scroll");
+      const overlay = document.getElementById("overlay");
+      if (overlay) {
+        overlay.classList.remove("hidden");
+        overlay.classList.add("show");
+      }
       const nextBtn = modalContent.querySelector("#nextBtn");
       const prevBtn = modalContent.querySelector("#prevBtn");
       const form = modalContent.querySelector("#checkupForm");
@@ -49,6 +54,12 @@ export function loadForm(modal, modalContent) {
         closeModalBtn.addEventListener("click", () => {
           modal.classList.remove("show");
           modalContent.innerHTML = "";
+          document.body.classList.remove("body-no-scroll");
+          const overlay = document.getElementById("overlay");
+          if (overlay) {
+            overlay.classList.remove("show");
+            overlay.classList.add("hidden");
+          }
         });
       }
     })

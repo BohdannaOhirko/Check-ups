@@ -21,3 +21,11 @@ export function filterCheckups(searchValue, checkups) {
     );
   });
 }
+export function createSignupButton(checkupId) {
+  const button = document.createElement("a");
+  button.href = "#";
+  button.className = "btn button-link openFormBtn";
+  button.textContent = "Записатись";
+  button.dataset.checkupId = checkupId;
+  return button;
+}
