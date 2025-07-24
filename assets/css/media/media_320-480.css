@@ -18,9 +18,24 @@
   .header__wrapper {
     flex-direction: column;
     align-items: center;
-    gap: 2px;
+    gap: 10px;
   }
-
+  .icon {
+    top: 35%;
+  }
+  .dropdown.open .dropdown-content {
+    margin-top: 10px;
+  }
+  .submenu-content.open {
+    top: 0px;
+    position: absolute;
+    left: 70px;
+  }
+  .submenu-content a {
+    padding: 5px;
+    text-align: center;
+    font-size: 15px;
+  }
   nav ul,
   nav[aria-label="Перемикач пакета"] ul {
     margin-top: 25px;
@@ -38,6 +53,9 @@
     position: static;
     width: 100%;
   }
+  .container {
+    padding: 0;
+  }
   .banner {
     text-align: center;
   }
@@ -47,8 +65,11 @@
     margin-top: 40px;
   }
   .banner p {
-    font-size: 12px;
+    font-size: 14px;
     text-align: center;
+  }
+  .banner .button-link {
+    margin-left: 0px;
   }
   .benefits-list {
     flex-wrap: wrap;
@@ -58,19 +79,37 @@
     font-size: 1.6rem;
   }
 
-  #checkup-container {
+  /* #checkup-container {
     padding: 1.5rem;
     gap: 1rem;
-  }
+  } */
 
   .checkup {
     padding: 1rem;
   }
+  .checkup-info-column h3 {
+    font-size: 22px;
+  }
+  .checkup-info-column p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .checkup-layout {
+    gap: 0px;
+  }
+  .checkup-details {
+    padding: 0rem;
+  }
+  .checkup-section {
+    padding: 0px;
+  }
   .checkup-benefits .benefit-item {
     padding-bottom: 0px;
+    max-width: 280px;
+    margin: 0 auto;
   }
   .checkup-details img {
-    width: 100%;
+    width: 90%;
     max-width: 300px;
   }
 
@@ -83,12 +122,16 @@
     text-align: center;
     line-height: 1.4;
   }
-
+  .package-details {
+    padding: 0;
+  }
   .package-details h4 {
     font-size: 1.1rem;
     text-align: center;
   }
-
+  .package-details ul {
+    margin-left: 0px;
+  }
   .package-details li {
     font-size: 0.9rem;
   }
@@ -99,9 +142,19 @@
   }
   #formTitle,
   legend {
-    font-size: 1.4rem;
+    font-size: 1.2rem;
   }
   #checkupForm {
     padding: 2rem 0 0 0;
+  }
+  #checkup-container {
+    padding: 0;
+  }
+  #modal {
+    max-width: 300px;
+  }
+  .modal-close {
+    top: 0px;
+    right: 5px;
   }
 }

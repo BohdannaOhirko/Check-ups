@@ -23,7 +23,7 @@
     width: 250px;
     display: flex;
     justify-content: center;
-    margin: 10px auto;
+    margin: 0px auto;
   }
 
   .benefits-list {
@@ -39,20 +39,27 @@
   .banner .button-link {
     margin-left: 20px;
   }
+  .checkup-benefits .benefit-item {
+    padding: 0;
+  }
   .checkup-layout {
     align-items: center;
   }
 
   .checkup-details img {
-    width: 100%;
+    width: 80%;
     margin-left: 20px;
     margin-bottom: 100px;
   }
   .checkup-info-column h3 {
     margin-top: 20px;
   }
+
   .package-details {
     background: none;
     box-shadow: none;
+  }
+  #modal {
+    max-width: 500px;
   }
 }

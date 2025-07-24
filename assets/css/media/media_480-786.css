@@ -15,4 +15,11 @@
   .checkup-benefits .benefit-item {
     min-height: 250px;
   }
+  .checkup-benefits .benefit-item.fancy {
+    background-color: inherit;
+    box-shadow: none;
+  }
+  #modal {
+    max-width: 430px;
+  }
 }

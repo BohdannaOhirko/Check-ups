@@ -1,6 +1,16 @@
 * {
   font-family: "Montserrat", sans-serif;
 }
+body {
+  background-color: #f5f5f5;
+}
+.checkup-details {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  box-sizing: border-box;
+}
 .checkup-details h2 {
   text-align: center;
   font-family: "Montserrat", sans-serif;
@@ -34,8 +44,8 @@
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
 }
 .checkup-details img {
-  width: 80%;
-  max-width: 600px;
+  width: 100%;
+  max-width: 100%;
   height: auto;
   display: block;
   margin: 0 auto 2rem auto;
@@ -52,6 +62,22 @@
   margin-bottom: 1rem;
   color: var(--gray-text);
   font-size: 1rem;
+}
+.checkup-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2 rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.checkup-image-column,
+.checkup-info-column {
+  flex: 1 1 500px;
+  min-width: 300px;
+  box-sizing: border-box;
 }
 
 nav[aria-label="Перемикач пакета"] ul {
@@ -102,6 +128,7 @@ nav[aria-label="Перемикач пакета"] li button:focus {
   padding: 1.5rem;
   border-radius: 6px;
   margin-top: 1.5rem;
+  background-color: #f5f5f5;
   /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); */
 }
 
