@@ -440,3 +440,58 @@ nav ul li a .plus {
   opacity: 0;
   pointer-events: none;
 }
+.search__form-add {
+  position: absolute;
+  top: 65%;
+  left: 15%;
+  transform: translateX(-50%);
+  z-index: 10;
+  width: 100%;
+  max-width: 300px;
+}
+
+.search-wrapper {
+  position: relative;
+  width: 100%;
+}
+.add {
+  font-size: 24px;
+  display: block;
+  width: 100%;
+  padding: 0 20px 0 16px;
+  height: 48px;
+  padding: 30px;
+  border: none;
+  border-radius: 5px;
+  background: none;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
+}
+.add::placeholder {
+  color: #d3d3d3 !important;
+}
+.add:focus {
+  outline: none;
+  background: rgba(177, 175, 175, 0.85);
+  opacity: 0.4;
+}
+.icon-add {
+  position: absolute;
+  top: 85%;
+  left: 95%;
+  transform: translateY(-50%);
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.icon-add path {
+  fill: #d3d3d3;
+  transition: fill 0.3s ease;
+}
+
+.web__search:focus ~ .icon-add path {
+  fill: #d3d3d3;
+}

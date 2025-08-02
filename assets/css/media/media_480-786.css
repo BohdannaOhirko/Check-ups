@@ -22,4 +22,7 @@
   #modal {
     max-width: 430px;
   }
+  .add {
+    left: 30%;
+  }
 }

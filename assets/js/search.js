@@ -94,6 +94,10 @@ export function initSearchPage() {
 
   const searchInput = document.getElementById("searchInput");
   searchInput.addEventListener("input", handleSearch);
+  const topSearchInput = document.getElementById("searchInputTop");
+  if (topSearchInput) {
+    topSearchInput.addEventListener("input", handleSearch);
+  }
   window.debugSearch = () => {
     const results = filterCheckups("дор", allCheckupsData);
     console.log("Результати пошуку 'дор':", results);

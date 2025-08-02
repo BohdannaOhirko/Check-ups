@@ -71,6 +71,7 @@ body {
   max-width: 1200px;
   margin: 0 auto;
   box-sizing: border-box;
+  align-items: flex-start;
 }
 
 .checkup-image-column,
@@ -177,14 +178,6 @@ nav[aria-label="Перемикач пакета"] li button:focus {
   max-height: none;
 }
 
-.checkup-layout {
-  display: flex;
-  margin: 50px auto;
-  max-width: 1200px;
-  flex-wrap: wrap;
-  align-items: flex-start;
-}
-
 .checkup-image-column {
   flex: 1 1 40%;
   min-width: 280px;
@@ -202,4 +195,33 @@ nav[aria-label="Перемикач пакета"] li button:focus {
   height: auto;
   border-radius: 12px;
   display: block;
+}
+.icon-img {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  background-image: url("/assets/images/checkmark.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-right: 8px;
+  animation: pulseCheck 1.5s ease-in-out infinite;
+}
+
+@keyframes pulseCheck {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.green-price {
+  color: var(--green-bar);
+  font-weight: bold;
 }

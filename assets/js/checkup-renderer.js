@@ -74,13 +74,11 @@ export function renderCheckupDetails(
     <h4>${pkg.name} пакет</h4>
     <ul>
       ${pkg.services
-        .map(
-          (s) => `<li><i class="fas fa-check" aria-hidden="true"></i>${s}</li>`
-        )
+        .map((s) => `<li><i class='icon-img' aria-hidden="true"> </i>${s}</li>`)
         .join("")}
     </ul>
     <div class="checkup-price-box">
-  <p class="price-color">Загальна вартість: від <span data-price="total"></span></p>
+  <p class="price-color">Загальна вартість: від <span data-price="total" class='green-price'></span></p>
 </div>  
   `;
 

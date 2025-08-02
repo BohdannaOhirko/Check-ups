@@ -1,5 +1,7 @@
 export function getSearchValue() {
-  return document.getElementById("searchInput").value.trim().toLowerCase();
+  const input1 = document.getElementById("searchInput");
+  const input2 = document.getElementById("searchInputTop");
+  return (input1?.value || input2?.value || "").trim();
 }
 
 export function filterCheckups(searchValue, checkups) {

@@ -62,4 +62,8 @@
   #modal {
     max-width: 500px;
   }
+  .add {
+    top: 10px;
+    left: 33%;
+  }
 }
